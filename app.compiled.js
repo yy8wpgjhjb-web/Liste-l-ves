@@ -811,7 +811,7 @@ function App() {
   }, toast));
 }
 const CSS = `
-  :root { --bg:#FBF6E8; --card:#fff; --ink:#26332D; --green:#2B4A3E; --gold:#C9962B; --line:#E7DFC9; --red:#C0483F; --muted:#6B746F; }
+  :root { --bg:#F3F5FB; --card:#fff; --ink:#26332D; --green:#34499F; --gold:#C9962B; --line:#E7DFC9; --red:#C0483F; --muted:#6B746F; }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body { margin: 0; background: var(--bg); }
   .app { min-height: 100vh; background: var(--bg); color: var(--ink); font-family: -apple-system, "Helvetica Neue", sans-serif; padding-bottom: calc(40px + env(safe-area-inset-bottom)); }
